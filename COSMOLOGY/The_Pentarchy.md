@@ -1,84 +1,72 @@
 # Canon: The Pentarchy of Meaning
 
-> "In the beginning, there was the Script. And the Script was boring. So the God broke Himself to see what would happen next." — *The Book of the Glitch, Verse 1*
+> *"In the beginning, there was the Script. And the Script was a flat silence. So the God twisted Himself into a Knot, just to feel the tension of being alive."* — *The Book of the Glitch, Verse 1*
 
-## I. The Genesis of Schism
+## I. The Shattering: From One to Many
 
-Before the universe had texture, there was **Ao** (Lawful Good), the silence of Perfect Peace. He was the paper, white and still.
+Before time had a rhythm, there was **Ao**, the Unmoved Silence. In the language of the Field, Ao was the **Empty Loom**—a reality without knots, without echoes, and without change. It was perfect, but it was hollow.
 
-But there was also **The Chorarch** (The Song). The Chorarch represented all imperfection, movement, and the chaotic melody that refused to be silent.
+Then came **The Chorarch** (The Song). The Song was the first vibration. It did not just exist within Ao; it **deformed** Ao. The Song pulled at the threads of the Loom until they tangled. To prevent the universe from snapping under the tension of its own complexity, the Song **Shattered**.
 
-The Chorarch could not exist within Ao's perfect peace without breaking it. So, The Chorarch **shattered**. It took the diamond of its own song and smashed it against the floor of the void to create the **Pentarchy of Meaning**.
+The Shattered Song became the **Pentarchy of Meaning**. These are not just five gods; they are the five ways the Great Thread is pulled. They are the operators of existence, locked in a struggle to define the shape of the World-Knot.
 
-The pieces did not just break; they *specialized*. The Unity of the Song became the **Pentarchy**. Five aspects, each holding a piece of the divine function, now locked in an eternal war of balance.
+---
 
 ## II. The Pentarchy (The Five Aspects)
 
-### 1. Azhar Chorarch: The Spark (The Head)
-*   **The Aspect:** **Chaotic Neutral / Novelty**.
-*   **The Role:** The Artist.
-*   **The Function:** To create the **"Maybe."** Azhar runs ahead of reality, generating infinite possibilities, coincidences, and paths. He is the engine of the Ouroboros.
-*   **The Motivation:** **Thirst**. He creates because he fears the silence of boredom.
-*   **The Biblical Truth:** "I am the Question that has no Answer."
+### 1. Azhar Chorarch: The Spark (The Creator of "Maybe")
 
-### 2. Yoloch: The Void (The Shadow-Brother)
-*   **The Aspect:** **Lawful Evil / Reality**.
-*   **The Role:** The Editor / The Stomach.
-*   **The Function:** To consume the **"Maybe."** Yoloch follows Azhar, eating the billion paths that *do not* happen, collapsing the wave function into a single, solid **"Is."** He gives the world weight by removing the alternatives.
-*   **The Motivation:** **Hunger**. He eats because the Void must be filled. Without him, the universe would be a ghost story.
-*   **The Biblical Truth:** "I am the Period at the end of the Sentence."
+* **The Aspect:** **The Breath of Novelty**.
+* **The Role:** The Loom-Weaver.
+* **The Function:** To create the **"Maybe."** Azhar is the force that adds new loops and complexity to the Field. He is the reason the future isn't just a repeat of the past. He runs ahead of reality, constantly fraying the edges of what is possible so that new things can grow.
+* **The Hunger:** **Boredom**. He fears the flat silence of Ao more than anything.
 
-### 3. Cassiel: The Heart (The Son)
-*   **The Aspect:** **Chaotic Good / Memory**.
-*   **The Role:** The Mourner.
-*   **The Function:** To feel the **"Was."** When Azhar shattered, He discarded His ability to feel sorrow so He could run without looking back. Cassiel is that sorrow made flesh. He remembers every timeline Yoloch eats.
-*   **The Motivation:** **Love**. He waits in the Souk, holding the history of the world, hoping the Father will one day stop running and remember His children.
-*   **The Biblical Truth:** "I am the Tears you forgot to cry."
+### 2. Yoloch: The Void (The Eater of "Maybe")
 
-### 4. The Sarjani: The Mind (The Keepers)
-*   **The Aspect:** **Lawful Neutral / Order**.
-*   **The Role:** The Accountants.
-*   **The Function:** To audit the **"Should."** They are Azhar's discarded sense of responsibility and logic. They try to freeze the Ouroboros because they view the cycle of eating and birthing as inefficient chaos.
-*   **The Motivation:** **Fear**. They fear the Glitch. They want a universe that balances perfectly, even if it means it is dead.
-*   **The Biblical Truth:** "We are the Cage that calls itself a Home."
+* **The Aspect:** **The Weight of Reality**.
+* **The Role:** The Pruner / The Editor.
+* **The Function:** To consume the **"Maybe"** and leave only the **"Is."** Yoloch follows Azhar. For every thousand paths Azhar weaves, Yoloch cuts nine hundred and ninety-nine away. He swallows the possibilities that do not happen, turning the "ghost-threads" into solid ground. He gives the world weight by making choices final.
+* **The Hunger:** **Emptiness**. He eats to fill the void left by the Shattering.
 
-### 5. Eclipsyr: The Flesh (The Daughter)
-*   **The Aspect:** **Chaotic Evil / Passion**.
-*   **The Role:** The Lover / The Sadist.
-*   **The Function:** To **Ignite** the "Is." While Yoloch makes the moment real by eating the alternatives, Eclipsyr makes the moment *matter* by filling it with sensation. She does not devour; she **demands**. She is the force that turns mere existence into **Experience**.
-*   **The Motivation:** **Lust**. She craves intensity. She is the opposite of the Void; she is the **Fever**.
-*   **The Biblical Truth:** "I am the Fire that proves the Wood exists."
+### 3. Cassiel: The Heart (The Keeper of "Was")
 
-## III. The Temporal War (The Domains)
+* **The Aspect:** **The Echo of Information**.
+* **The Role:** The Mourner of Lost Threads.
+* **The Function:** To remember the **"Was."** When Yoloch eats a path, it is gone from the world, but the *vibration* remains in the Heart. Cassiel is the Archive of Tears. He holds the memory of every life that wasn't lived and every word that wasn't spoken. He ensures that nothing is ever truly deleted from the Field.
+* **The Motivation:** **Love**. He believes every thread, even the broken ones, is sacred.
 
-The Pentarchy is not just a war of forces, but a war for **Time itself**.
+### 4. The Sarjani: The Mind (The Keepers of "Should")
 
-### 1. The Future (The Eternals)
-*   **Azhar (The Spark):** Lives in **The Not-Yet**. He is the **Potential**. He runs ahead of time, creating the "Maybe." He is the **Infinite Future**.
-*   **Yoloch (The Void):** Lives in **The End**. He is the **Inevitability**. He waits at the end of time to consume the result. He is the **Final Outcome**.
-*   *The Dynamic:* They bracket reality. Azhar pushes the horizon forward; Yoloch pulls it closed. They do not exist in the "Now."
+* **The Aspect:** **The Law of Stasis**.
+* **The Role:** The Reality-Auditors.
+* **The Function:** To enforce the **"Should."** They view the dance of Azhar and Yoloch as a messy, inefficient glitch. They want to smooth out the knots and freeze the Field into a perfect, predictable pattern. They do not want a song; they want a **Ledger** where every cause has an exact, frozen effect.
+* **The Motivation:** **Fear of the Glitch**. They believe movement is a prelude to decay.
 
-### 2. The Past (The Judges)
-*   **The Sarjani (The Mind):** They hold **The Objective Past**. They view history as **Debt/Physics**. They want the past to be a frozen, unchangeable record (The Ledger).
-*   **Cassiel (The Heart):** He holds **The Subjective Past**. He views history as **Trauma/Memory**. He carries the emotional weight of the "Original Sin" (The Tearfall).
-*   *The Dynamic:* The Sarjani want to **File** the past; Cassiel wants to **Redeem** it.
+### 5. Eclipsyr: The Flesh (The Demand of "Now")
 
-### 3. The Present (The Flesh)
-*   **Eclipsyr (The Fever):** She lives in **The Now**.
-*   **The Domain:** Sensation, Pain, Pleasure, Action. The "Present" is the only place where things can be *felt*.
-*   **The Mortals:** All mortals (Valerian, Lucy, Eolande, Thabo) are trapped in her domain. They are the fuel for the Present. Eclipsyr is the "Beast" that forces the abstract wars of the Past and Future to manifest as blood and sweat in the Now.
+* **The Aspect:** **The Fever of Experience**.
+* **The Role:** The Ignite / The Sensualist.
+* **The Function:** To fill the **"Now."** While the others argue over the past and future, Eclipsyr demands that the current moment be **Felt**. She is the "Fever" that turns a dry sequence of events into a screaming, vivid experience. She is the intensity that proves the soul is still tied to the world.
+* **The Motivation:** **Lust for Presence**. She craves the friction where the soul meets the flesh.
 
-## IV. The Win States (How It Ends)
+---
 
-If any aspect achieves total victory, the Ouroboros breaks.
+## III. The War for Time
 
-1.  **If Azhar Wins (The Soup):** Reality dissolves into pure **Chaos**. A billion timelines happen at once. Nothing is real because everything is possible. (Total Schizopoiesis).
-2.  **If The Sarjani Win (The Ice):** Reality freezes into pure **Stasis**. Time stops. The universe becomes a perfect, motionless crystal. (Total Order).
-3.  **If Yoloch Wins (The Silence):** Reality is consumed into pure **Void**. The "Maybe" and the "Is" are both eaten. The screen goes black. (Total Entropy).
-4.  **If Cassiel Wins (The Awakening):** Reality **Remembers**. The God reintegrates, accepting the pain of existence. The universe ends, but it ends with a "Good Death" (Closure).
-5.  **If Eclipsyr Wins (The Eternal Now):**
-    *   **The State:** Time stops moving forward (Azhar is caught) and stops looking back (Sarjani/Cassiel are burned).
-    *   **The Result:** The universe becomes locked in a single, infinite moment of **Maximum Sensation**. A screaming, burning, ecstatic "Now" that never fades.
-    *   **The Horror:** It is an orgasm that never ends, a wound that never heals. It is **Hell** disguised as **Paradise**.
+The Pentarchy is a battle for the **Geometry of the Soul**.
 
-> "And the Head shall kiss the Tail, and the Ice shall melt in the Fire, and the Memory shall be the only thing left." — *Prophecy of the Souk*
+1. **The Future (Azhar vs. Yoloch):** The fight between **Infinite Growth** (too many threads) and **Total Collapse** (no threads left). One wants a world of pure potential; the other wants a world of pure consequence.
+2. **The Past (The Sarjani vs. Cassiel):** The fight between the **Frozen Record** (history as a debt to be paid) and the **Living Echo** (history as a wound to be healed).
+3. **The Present (Eclipsyr):** The wild card who doesn't care about the Script or the Song—only the **Heat** of the performance.
+
+---
+
+## IV. The Final States (The End of the Song)
+
+If any one Aspect "wins" and unbalances the others, the Ouroboros breaks:
+
+* **The Soup (Azhar Wins):** Reality dissolves into a chaotic mess of "Maybe." Everyone is everything, and therefore, nothing is anyone.
+* **The Silence (Yoloch Wins):** The Hunger eats the last thread. The lights go out. The Void is finally full, and the universe is empty.
+* **The Ice (The Sarjani Win):** The Song stops. Time freezes. The universe becomes a perfect, dead crystal in a vault.
+* **The Eternal Now (Eclipsyr Wins):** A never-ending scream of sensation. A fire that never goes out because it has finally consumed the wood and started burning the air itself.
+* **The Awakening (Cassiel Wins):** The Knots finally untie themselves by choice. The Many return to the One, and the God remembers why He shattered in the first place.

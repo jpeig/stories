@@ -1,6 +1,6 @@
 import os
 
-ROOT_DIR = r"d:\Stories\stories"
+ROOT_DIR = r"c:\\Projects\\stories"
 OUTPUT_DIR = os.path.join(ROOT_DIR, "output")
 STORIES_DIR = os.path.join(ROOT_DIR, "STORIES")
 
@@ -28,11 +28,10 @@ def write_separator(f, filepath):
 
 def consolidate_global():
     output_file = os.path.join(OUTPUT_DIR, "master.md")
-    print(f"Consolidating global files and script to {output_file}...")
+    print(f"Consolidating global files to {output_file}...")
     
     with open(output_file, "w", encoding="utf-8") as outfile:
-        # Include the script itself first or just find it in the walk
-        script_file = os.path.basename(__file__)
+
         
         # Walk from root
         for root, dirs, files in os.walk(ROOT_DIR):
@@ -40,20 +39,14 @@ def consolidate_global():
             
             for file in files:
                 full_path = os.path.join(root, file)
-                # Include .md files OR the script itself
-                if file.lower().endswith(".md") or file == script_file:
+                # Include .md files
+                if file.lower().endswith(".md"):
                     try:
                         with open(full_path, "r", encoding="utf-8") as infile:
                             content = infile.read()
                             write_separator(outfile, full_path)
-                            # Wrap script content in a code block if it's the script
-                            if file == script_file:
-                                outfile.write("```python\n")
-                                outfile.write(content)
-                                outfile.write("\n```\n")
-                            else:
-                                outfile.write(content)
-                                outfile.write("\n")
+                            outfile.write(content)
+                            outfile.write("\n")
                     except Exception as e:
                         print(f"Error reading {full_path}: {e}")
 

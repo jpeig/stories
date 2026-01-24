@@ -1,22 +1,40 @@
-# Binding and Symbiosis
+# The Resonance of Binding
 
-**Type:** Magical Pact / Metaphysical State
-**Examples:** Lucy & Yoloch, Eolande & Bhaal, Valerian & Eclipsyr
+**Type:** Chordal Braiding / Soul-Knotting
+**Examples:** Lucy & Yoloch (The Void-Knot), Eolande & Bhaal (The Green Weave), Valerian & Eclipsyr (The Fever-Bond)
 
 ## Overview
-Binding is a profound metaphysical union between a mortal host and a higher (or lower) entity. Unlike simple possession, which is parasitic and often temporary, Binding is a symbiotic merging of essences. The two beings share a soul-space, power, and often a destiny.
+
+In the eyes of those who understand the **Chorarch Field**, a soul is not a "thing," but a unique **Knot of Identity** tied into the fabric of reality. **Binding** is the forbidden art of braiding two such knots into a single, unified cord. It is a state where two separate songs begin to vibrate at the same frequency, sharing a single boundary between their internal world and the external cosmos.
+
+Unlike possession—which is a violent invasion of another's space—Binding is a **Resonant Alignment**. The two beings no longer exist as separate echoes; they become a single, higher-order melody.
 
 ## Mechanics
-- **The Anchor**: A third party or object is often required to stabilize the initial binding (e.g., Aldric acting as the anchor for Lucy and Yoloch).
-- **Symbiosis**: The host grants the entity agency in the physical world and a grounding in mortality (which entities often lack). The entity grants the host power, knowledge, and protection.
-- **The Bleed**: Over time, the personalities and memories of the host and entity may begin to bleed into each other.
-- **Ecological Stewardship**: In some cases (like Eolande), the binding is framed as a form of stewardship, where the host "manages" the entity like a dangerous but necessary part of an ecosystem.
+
+* **The Harmonic Fulcrum (The Anchor)**: Because mortal souls and Eternal entities vibrate at vastly different "pitches," a third party (an Anchor like Aldric) is required to act as a tuning fork. The Anchor stabilizes the resonance, preventing the mortal soul from shattering during the initial strike of the entity's presence.
+* **The Grounding Exchange**: The mortal provides the **"Is"**—the heavy, weighted reality of the physical world. This gives the entity a "seat" in time, allowing them to affect the world without drifting back into the void. In exchange, the entity provides the **"Maybe"**—access to the infinite power and hidden paths of the Chorarch Field.
+* **The Chordal Bleed**: As the two souls remain braided, their "echoes" (memories, habits, and wills) begin to overlap. This is not just sharing thoughts; it is the fundamental blending of two histories into one. The host may begin to remember the birth of stars, while the entity may suddenly feel the sting of mortal hunger.
+* **The Stewardship of the Wild**: As seen in the Wildfel Wood, some view Binding as **Harmonic Pruning**. The host acts as a gardener for the entity’s power, ensuring its vast energy doesn't "overgrow" and choke out the local reality.
 
 ## Risks
-- **Loss of Self**: The host risks being overwhelmed by the entity's vastness.
-- **Corruption**: If the entity is malevolent or chaotic (like Yoloch), the host must constantly fight to maintain control and moral compass.
-- **Rejection**: If the symbiosis fails, the resulting backlash can destroy both host and entity, or create an abomination.
 
-## Cultural Views
-- **The Council of Nine**: Generally views Binding as dangerous heresy, often imprisoning or executing those involved.
-- **The Wildfel Wood**: Views it as a natural, albeit dangerous, part of the cycle (e.g., Eolande's view).
+* **Structural Collapse (Loss of Self)**: If the entity’s "song" is too loud, the mortal’s knot is pulled straight and assimilated. The host ceases to be an individual and becomes a mere puppet for the entity's vastness.
+* **The Rot of Dissonance (Corruption)**: Binding with a force of the Void (like **Yoloch**) introduces a hunger that cannot be satisfied. If the host cannot maintain their own rhythm, they begin to "eat" the possibilities of their own future, leading to a life of hollowed-out despair.
+* **Topological Tear (Rejection)**: If the resonance fails, the two souls "snap" apart. This can tear a hole in the Chorarch Field itself, resulting in an **Abomination**—a creature with two broken souls trapped in a single, dying body.
+
+## Cultural Perspectives
+
+* **The Council of Nine**: They view the soul as a sacred, static object that must never be altered. To them, Binding is **"Soul-Folding,"** a crime that threatens the stability of the Great Script.
+* **The Wildfel Wood**: They understand that the Song is meant to be harmonized. To them, Binding is simply a **"Deep Duet,"** a dangerous but beautiful way to participate in the cycle of the world.
+
+---
+
+### The Pentarchy of Bonds
+
+| Aspect | Nature of the Bond | Resulting State |
+| --- | --- | --- |
+| **Azhar (The Spark)** | Wild and flickering | **The Glitch-Walker**: Unpredictable luck and constant change. |
+| **Yoloch (The Void)** | Heavy and consuming | **The Reality-Weight**: Ability to erase threats and "anchor" the world. |
+| **Eclipsyr (The Flesh)** | Burning and intense | **The Fever-Vessel**: Peerless passion, sensory height, and agony. |
+| **The Sarjani (The Mind)** | Cold and rigid | **The Ledger-Bound**: Perfect memory and the power to freeze time. |
+| **Cassiel (The Heart)** | Melancholic and deep | **The Echo-Bearer**: Power drawn from the "Was" and the weight of history. |
